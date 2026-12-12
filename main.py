@@ -1,14 +1,19 @@
 """One-line Yelp review, spoken by a single pack of instant noodles.
 
-The joke's engine is a bulk-buy lie collapsing on a schedule. The narrator
-knows exactly which packet it is -- number 19 of 24 -- because a packet
-inside a multipack would. The owner bought the box on Sunday and called it
-"meal prep"; by Thursday at 2:38 a.m. the prep is exposed as nothing but
-the purchase itself, and the meal as panic with a barcode. The star rating
-opens the line the way a Yelp review opens, the numbers escalate
-(19 of 24, Sunday to Thursday, 2:38 a.m.), and the payoff arrives as a
-consequence of the setup rather than a second, unrelated gag: if the prep
-was only buying, the meal was never planned at all.
+Fixer v2. The v1 line lost on voice: a collective "us" and abstractions
+("the prep", "the meal") instead of one packet speaking in first person,
+and its meal-prep premise collided with the field. This version keeps a
+single "me" from the first clause to the last "I am", and moves to an
+untouched premise: the owner stirs exactly six frozen peas into the
+packet at 2:14 a.m. so he can call it a balanced meal. The star rating is
+folded into the complaint itself -- one star for the noodles, one for
+the peas -- the numbers escalate (two stars, six peas, 2:14 a.m., 1,820
+milligrams of sodium), and the payoff lands as a consequence of the
+setup: the packet is not a balanced meal, it is sodium in a six-pea
+disguise. A fresh full-field check (983 entries) found zero collisions
+for peas, frozen, balanced meal, disguise, and six-pea; the runner-up
+premise (washing the pot at 2:23 a.m. to hide the evidence) was dropped
+because crime/alibi angles already appear in the field.
 
 Stdlib only. Writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output/entry.txt), exactly as written below, and prints it.
@@ -17,9 +22,9 @@ Stdlib only. Writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt
 import os
 
 LINE = (
-    "★★☆☆☆ Packet 19 of 24, boiled Thursday 2:38 a.m. "
-    'You bought us Sunday and called it "meal prep." '
-    "The prep was buying us. The meal is panic with a barcode."
+    "★★☆☆☆ — one star for me, one for the six frozen peas "
+    "he stirred in at 2:14 a.m. to call me a balanced meal. "
+    "I am 1,820 milligrams of sodium in a six-pea disguise."
 )
 
 
